@@ -1,0 +1,14 @@
+{
+  "ativo": "azul",
+  "limiarErroPct": 1,
+  "limiarP95Ms": 500,
+  "ambientes": [
+    {"nome": "azul", "versao": "v1.4.2", "replicas": 3, "taxaErroPct": 0.4, "p95Ms": 210, "cpuPct": 46,
+     "checks": [{"nome": "http /healthz", "critico": true, "ok": true, "latenciaMs": 12},
+                {"nome": "banco de dados", "critico": true, "ok": true, "latenciaMs": 38}]},
+    {"nome": "verde", "versao": "v1.5.0", "replicas": 3, "taxaErroPct": 0.2, "p95Ms": 180, "cpuPct": 31,
+     "checks": [{"nome": "http /healthz", "critico": true, "ok": true, "latenciaMs": 9},
+                {"nome": "banco de dados", "critico": true, "ok": true, "latenciaMs": 33},
+                {"nome": "smoke test checkout", "critico": true, "ok": true, "latenciaMs": 240}]}
+  ]
+}
